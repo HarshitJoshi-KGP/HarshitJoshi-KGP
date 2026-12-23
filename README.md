@@ -6,7 +6,7 @@ B.Tech. student at IIT Kharagpur with a minor in Artificial Intelligence. I buil
 
 | Project | What it does | Demo |
 |---|---|---|
-| **[Distributed API Gateway](https://github.com/HarshitJoshi-KGP/distributed-api-gateway)** | API gateway with five rate-limiting algorithms as atomic Redis Lua scripts. Limits hold across instances. |  |
+| **[Distributed API Gateway](https://github.com/HarshitJoshi-KGP/distributed-api-gateway)** | API gateway with five rate-limiting algorithms as atomic Redis Lua scripts. Limits hold across instances. | [Open](https://appapppy-gsv9xmn2axdihtthgvy3xa.streamlit.app/) |
 | **[Realtime TaskBoard](https://github.com/HarshitJoshi-KGP/realtime-taskboard)** | Collaborative Kanban board with WebSockets, Redis pub/sub and conflict-safe edits. |  |
 | **[Lead Triage](https://github.com/HarshitJoshi-KGP/lead-triage)** | Turns messy inbound messages into checked sales leads. The LLM extracts, fixed rules decide. |  |
 | **[MLOps Pipeline](https://github.com/HarshitJoshi-KGP/mlops-pipeline)** | Model pipeline with DVC and MLflow: quality gates, drift detection and automatic retraining. | [Open](https://vnafwt6jayxgiq4u2i8jnv.streamlit.app/) |
