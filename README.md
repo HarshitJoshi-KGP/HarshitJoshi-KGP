@@ -34,7 +34,7 @@ B.Tech. student at IIT Kharagpur with a minor in Artificial Intelligence. I buil
 |---|---|---|
 | **[SQL Co-pilot](https://github.com/HarshitJoshi-KGP/SQL-Copilot)** | Ask a database questions in plain English. Checked, read-only SQL with charts. 29 of 30 correct. | [Open](https://3kyfse8rgm9kpjhmqsnimd.streamlit.app/) |
 | **[AlphaAgents](https://github.com/HarshitJoshi-KGP/alpha-agents)** | Five LLM analyst agents debate a stock and a portfolio manager explains the decision. | [Open](https://crmmjt3sjqmd3ns9bwfwpu.streamlit.app/) |
-| **[LLM Judge Monitor](https://github.com/HarshitJoshi-KGP/llm-judge-monitor)** | Scores LLM answers, checks the judge against human labels and detects when it drifts. |  |
+| **[LLM Judge Monitor](https://github.com/HarshitJoshi-KGP/llm-judge-monitor)** | Scores LLM answers, checks the judge against human labels and detects when it drifts. | [Open](https://bsolwbeumuzewuyl4g6x9r.streamlit.app/) |
 | **[Multi-Agent Research](https://github.com/HarshitJoshi-KGP/Build-a-Multi-Agent-AI-Research-System)** | Agents that research a topic, write a sourced report, then critique and revise it. | [Open](https://p7sd7kwhpxkl3zxjay4ksd.streamlit.app/) |
 | **[AI Career Copilot](https://github.com/HarshitJoshi-KGP/ai-career-copilot)** | Finds skill gaps from a resume, recommends courses and runs a mock interview. | [Open](https://appapppy-ytwkh8vvgcxvnm3wfy48ma.streamlit.app/) |
 | **[AI Video Assistant](https://github.com/HarshitJoshi-KGP/AI-Video-Assistant-with-RAG)** | Turns a video into a transcript, summary and action items, then answers questions. Supports Hinglish. | [Open](https://nayi8hdwhc4prda9nia6pm.streamlit.app/) |
